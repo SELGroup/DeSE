@@ -1,4 +1,4 @@
-This project implements the code for the paper **"Unsupervised Graph Clustering with Deep Structural Entropy"**, which is accepted to Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2025 (KDD 2025).
+This project implements the code for the paper **"Unsupervised Graph Clustering with Deep Structural Entropy"**, which is accepted to Proceedings of the **ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2025 (KDD 2025)**.
 
 If you use this project, please cite:
 
